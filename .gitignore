@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# episode videos (~50 MB); README GIFs live in report/gifs/
+outputs/**/videos/
+outputs/**/*.mp4
